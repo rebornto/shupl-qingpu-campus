@@ -1,27 +1,37 @@
-# 青浦·入夜
+# 青浦·入夜 Ⅱ
 
-**上海政法学院青浦校区 · 三维漫游短片**　｜　01:08 · 1920 × 1080 · 24 fps
+**上海政法学院青浦校区 · 三维漫游短片**　｜　01:08 · 1920 × 1080 · 24 fps · 立体声
 
-[**下载成片 · MP4（183 MB）**](https://github.com/rebornto/shupl-qingpu-campus/releases/download/v1.0.0/SHUPL-Qingpu-1080p.mp4)　 · 　[**下载可编辑场景 · Blender（35 MB）**](https://github.com/rebornto/shupl-qingpu-campus/releases/download/v1.0.0/SHUPL-Qingpu.blend)
+[**下载成片 · MP4**](https://github.com/rebornto/shupl-qingpu-campus/releases/download/v2.0.0/SHUPL-Qingpu-1080p-v2.mp4)　｜　[**下载可编辑场景 · Blender**](https://github.com/rebornto/shupl-qingpu-campus/releases/download/v2.0.0/SHUPL-Qingpu-v2.blend)　｜　[第一版](https://github.com/rebornto/shupl-qingpu-campus/releases/tag/v1.0.0)
 
-[![《青浦·入夜》正片第 32 秒，临水建筑与湖面倒影](preview.jpg)](https://github.com/rebornto/shupl-qingpu-campus/releases/download/v1.0.0/SHUPL-Qingpu-1080p.mp4)
+[![暮色中的图书馆，窗灯映在明镜湖上。画面截自新版成片。](preview-v2.jpg)](https://github.com/rebornto/shupl-qingpu-campus/releases/download/v2.0.0/SHUPL-Qingpu-1080p-v2.mp4)
 
-镜头穿过东大门，沿迎宾大道进入明德楼天井。日光掠过图书馆和钟楼，落在明镜湖上。天色渐暗，栈桥和运动场的灯依次亮起。
+午后的光落在明镜湖上。沿迎宾大道向前，树影从镜头两侧掠过。摄影机贴近明德楼的玻璃圆厅，一路升到采光棚上方，俯看天井。再回到湖边时，夕阳照亮了柳树下的单车。图书馆的窗灯映入水面，栈桥和运动场渐次亮起。
 
-## 镜头与场景
+## 镜头时间表
 
-| 时间 | 画面 | Blender 起始帧 |
+| 时间（约） | 画面 | Blender 起始帧 |
 | --- | --- | ---: |
-| 00:00 | 东大门、迎宾大道 | 1 |
-| 00:12 | 田径场、明德楼天井、水上圆厅 | 288 |
-| 00:27 | 图书馆、明镜湖、明文苑 | 637 |
-| 00:40 | 钟楼斜照、湖畔日暮 | 970 |
-| 00:50 | 栈桥入夜、运动场亮灯、校园夜景 | 1197 |
+| 00:00 | 明镜湖与栈桥 | 1 |
+| 00:05 | 东大门 | 121 |
+| 00:08 | 迎宾大道与玻璃门厅 | 197 |
+| 00:12 | 明德楼圆厅上升至天井 | 288、401 |
+| 00:22 | 隔湖望向教学楼 B 区 | 530 |
+| 00:27 | 图书馆石拱与花坡 | 637 |
+| 00:30 | 图书馆湖畔回廊 | 727 |
+| 00:36 | 柳荫下的单车 | 864 |
+| 00:40 | 夕照中的红砖塔楼 | 970 |
+| 00:45 | 图书馆亮灯与湖面倒影 | 1084 |
+| 00:50 | 俯瞰湖心岛 | 1197 |
+| 00:54 | 田径场和篮球场 | 1288 |
+| 01:00 | 拉远至校园夜景 | 1440 |
 
-用 Blender 5.3.1 打开 `SHUPL-Qingpu.blend`。场景打开时位于第 773 帧，显示湖畔的相机视角。将鼠标移到视图内，按 Shift + ← 回到第 1 帧，按空格播放。时间轴共 1,632 帧，设有 14 个镜头标记。建筑、场地和植被可编辑，贴图已打包到场景中。
+## 打开场景
 
-成片与 Blender 场景共用几何模型和相机轨迹。成片使用独立渲染器处理水面、光照与调色，Blender 预览的光影会有差异。建筑高度和缺少影像的立面按现有资料估算。
+用 Blender 5.3.1 打开 `SHUPL-Qingpu-v2.blend`，初始画面停在第 221 帧的迎宾大道。将鼠标移到视图内，按 **Shift + ←** 回到片头，按 **空格** 播放。全片 1,632 帧，共 13 个镜头。时间轴有 14 个标记，明德楼圆厅和天井共用一段连续的升空运镜。
+
+场景含 52 组建筑与场地、11,949 株乔灌木、777 盏场地灯和 31 张内嵌贴图。建筑高度、背立面和影像未覆盖的区域按现有资料估算。成片与场景共用模型和相机轨迹。成片的玻璃反射、窗内景深、水面波纹和日夜光影由独立渲染器处理，Blender 视图的效果会有差异。
 
 ## 创作参考
 
-校园布局与建筑外观参考上海政法学院公开的[校区总平面图](https://www.shupl.edu.cn/jjb/2017/1018/c2392a67049/page.htm)、[光影校园](https://www.shupl.edu.cn/1257/list.htm)及实拍视频《印象·上政》。部分环境和材质素材来自 [Poly Haven](https://polyhaven.com/)。配乐取自《雪落长安》西北工业大学长安校区漫游视频的音轨。
+校园布局和建筑外观参考上海政法学院的[校区总平面图](https://www.shupl.edu.cn/jjb/2017/1018/c2392a67049/page.htm)、[光影校园](https://www.shupl.edu.cn/1257/list.htm)和实拍视频《印象·上政》。部分环境和材质素材来自 [Poly Haven](https://polyhaven.com/)。运镜参考《雪落长安》西北工业大学长安校区电影漫游，配乐取自该视频音轨。
